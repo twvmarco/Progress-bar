@@ -1,0 +1,32 @@
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.exe
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.deps.json
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.runtimeconfig.json
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.dll
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.pdb
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.Form1.resources
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.AssemblyInfo.cs
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.dll
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\refint\WinFormsApp1.dll
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.pdb
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.genruntimeconfig.cache
+D:\Itec\II Parcial\Programacion\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\ref\WinFormsApp1.dll
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.exe
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.deps.json
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.dll
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows\WinFormsApp1.pdb
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.Form1.resources
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.dll
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\refint\WinFormsApp1.dll
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.pdb
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\marco\Downloads\Progress-Bar-main\Progrress Bar\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows\ref\WinFormsApp1.dll
